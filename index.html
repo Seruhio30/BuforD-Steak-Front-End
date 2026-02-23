@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+    <!-- Responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Autoría y descripción -->
+    <meta name="author" content="SeruhioCode30 (Sergio Herrera Rivera)">
+    <meta name="description" content="Sitio web para comida rapida Burfor's Steak, negocio  familiar.">
+
+    <!-- SEO -->
+    <meta name="keywords"
+        content="Hambrguesa, papas fritas, fast food, comida rapida, comida para llevar, pollo, postres">
+    <meta name="robots" content="index, follow">
+
+    <!-- Seguridad básica -->
+
+    <!-- Tema para móviles -->
+    <meta name="theme-color" content="#0d6efd">
+
+    <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="comida rapida">
+    <meta property="og:description" content="Deliciosa comida rapida, preparada con amor al mejor estilo gourmet">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+
+
+    <title>Budford Steak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital@0;1&family=Poppins:wght@300;400;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/carrito.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html">
+                <img src="assets/icons/logo-bufor'd.jpeg" alt="Budford Logo" class="logo">
+            </a>
+        </div>
+        <button id="hamburger" class="hamburger" aria-label="Toggle-navigation"></button>
+        <nav class="nav" id="nav-bar">
+            <a href="#banner">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="carrito.html">Pedidos</a>
+
+        </nav>
+
+        <div class="cart-container">
+            <a href="carrito.html">
+                <img src="assets/icons/compras.png" alt="Carrito" class="cart-icon">
+                <span id="cartCount">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <main>
+        <section class="hero" id="banner">
+            <img src="" alt="Banner" class="banner">
+            <div class="content">
+                <h1 id="hero-title">Burfor's Steak</h1>
+
+                <a href="#menu" class="btn">Ordenar</a>
+            </div>
+        </section>
+
+
+        <section class="nosotros" id="nosotros">
+            <div class="nosotros-titulo">
+                <h1>Burfor's Steak</h1>
+            </div>
+            <div class="nosotros-container">
+                <div class="text-container">
+                    <h4>Servicio</h4>
+                    <h1>Deliciosa Comida Rapida Para Llevar</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo assumenda numquam quod qui
+                        itaque, perferendis dolores dolore, recusandae harum pariatur officiis at nulla quibusdam iusto
+                        sint, ratione nisi saepe.</p>
+                </div>
+                <div class="img-container">
+                    <img src="assets/img/rotulo.jpeg">
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2>Nuestro Menú</h2>
+
+            <!-- Botones de categorías -->
+            <div id="filtros" class="filtros">
+                <button data-categoria="todos" class="activo">Todos</button>
+                <button data-categoria="hamburguesas">Hamburguesas</button>
+                <button data-categoria="pollo">xxxx</button>
+                <button data-categoria="tacos">xxxxx</button>
+            </div>
+
+            <!-- Contenedor de productos -->
+            <div id="product-menu" class="product-menu"></div>
+        </section>
+
+
+        <!-- Sección Carrito -->
+        <section class="carrito" id="carrito">
+            <h2>Tu Pedido</h2>
+            <div class="cart-items">
+                <!-- Productos añadidos -->
+            </div>
+
+            <!--<div class="cart-summary">
+                <label for="tipo-entrega">¿Cómo deseas recibir tu pedido?</label>
+                <select id="tipo-entrega">
+                    <option value="retiro">Retiro en tienda</option>
+                    <option value="envio">Envío a domicilio</option>
+                </select>
+                <p id="costo-envio">Costo de envío: $0</p>
+                <p id="total-pedido">Total: $0</p>
+                <button class="btn-confirmar">Confirmar Pedido</button>
+            </div>-->
+        </section>
+
+        <!-- Sección Contacto 
+        <section class="contacto" id="contacto">
+            <h2>Contáctanos</h2>
+            <form>
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="email" placeholder="Tu correo" required>
+                <textarea placeholder="Mensaje"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>-->
+    </main>
+
+    <footer>
+        <div class="footer-copy">
+            <p>© 2026 Bufor'D Todos los derechos reservados.</p>
+            <p class="dev-credit">Desarrollado por <a
+                    href=" https://seruhio30.github.io/Portfolio-SeruhioCode30-Front-End/"
+                    target="_blank">SeruhioCode30</a></p>
+        </div>
+
+    </footer>
+
+
+
+    <div id="extrasModal" class="modal hidden">
+        <div class="modal-content">
+            <h3 id="modal-title"></h3>
+            <div id="extras-container"></div>
+
+            <div class="modal-actions">
+                <button id="confirm-extras" class="btn">Añadir al carrito</button>
+                <button id="close-modal" class="btn-secondary">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="floating-cart-btn" class="hidden">
+        🛒 Ver carrito (<span id="float-count">0</span>)
+    </button>
+    <script type="module" src="scripts/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "nombre": " Staker de carne cerdo",
+    "subtitle": "PENDIENTE",
+    "descripcion": "Carne 100% cerdo.",
+    "precio": 1800,
+    "imagen": "assets/img/staker-cerdo-marinado.jpeg",
+    "categoria": "cerdo",
+    "featured": true,
+    "extras": [],
+  "removibles": ["Tomate", "Lechuga", "Cebolla"]
+  },
+  {
+    "id": 2,
+    "nombre" : "Medallones de cerdo",
+    "subtitle": "PENDIENTE",
+    "descripcion": "corte exportación americano este viene acompañado con papas fritas ensalada más refresco",
+    "precio": 3900,
+    "imagen": "assets/img/medallon-cerdo-papas.jpeg",
+    "categoria": "cerdo",
+    "featured": true,
+    "extras": [
+    { "nombre": "Queso", "precio": 300 },
+    { "nombre": "Tocineta", "precio": 500 },
+    { "nombre": "Huevo", "precio": 400 }
+  ],
+  "removibles": ["Tomate", "Lechuga", "Cebolla"]
+  
+  },
+{
+  "id": 3,
+  "nombre": "Papa Nachos",
+  "subtitle": "Extra queso, extra placer",
+  "descripcion": "Tortilla chips de maíz, frijol molido, lechuga, salsa queso, mayonesa de la casa, salsa de tomate",
+  "categoria": "nachos",
+  "featured": true,
+  "imagen": "assets/img/papa-nachos.jpeg",
+  "variantes": [
+    { "nombre": "Carne de cerdo marinada", "precio": 3500 },
+    { "nombre": "Carne mechada", "precio": 3500 },
+    { "nombre": "Mixtos", "precio": 4000 },
+    { "nombre": "Nachos de Antaño", "precio": 3200 }
+  ],
+  "extras": [
+    { "nombre": "Queso", "precio": 300 },
+    { "nombre": "Tocineta", "precio": 500 }
+  ],
+  "removibles": ["Tomate", "Lechuga"]
+},
+  
+  {
+    "id": 4,
+    "nombre": "Costilla Lechon",
+    "subtitle": "Corte San Luis, extra placer",
+    "descripcion": "Costilla de lechón corte San Luis.\nSalsas:\nBBQ\nBBQ Guayaba\nChipotle\nBuffalo wild\nMostaza miel",
+    "precio": 1200,
+    "imagen": "assets/img/costilla.jpeg",
+    "categoria": "hamburguesas",
+    "featured": true,
+    "extras": [
+    { "nombre": "Queso", "precio": 300 },
+    { "nombre": "Tocineta", "precio": 500 },
+    { "nombre": "Huevo", "precio": 400 }
+  ],
+  "removibles": ["Tomate", "Lechuga", "Cebolla"]
+  },
+  
+  {
+    "id": 5,
+    "nombre": "Chifrijo",
+    "subtitle": "",
+    "descripcion": "Dos deliciosas mini-burguer con todo el sabor original!",
+    "precio": 1200,
+    "imagen": "assets/img/chifrijo.jpeg",
+    "categoria": "especial",
+    "featured": false,
+    "extras": [
+    { "nombre": "Queso", "precio": 300 },
+    { "nombre": "Tocineta", "precio": 500 },
+    { "nombre": "Huevo", "precio": 400 }
+  ],
+  "removibles": ["Tomate", "Lechuga", "Cebolla"]
+  },
+  
+  {
+    "id": 6,
+    "nombre": "Alitas",
+    "subtitle": "",
+    "descripcion": "Alitas de pollo",
+    "precio": 1200,
+    "imagen": "assets/img/alitas.jpeg",
+    "categoria": "pollo",
+    "featured": false,
+    "extras": [
+    { "nombre": "Queso", "precio": 300 },
+    { "nombre": "Tocineta", "precio": 500 },
+    { "nombre": "Huevo", "precio": 400 }
+  ],
+  "removibles": ["Tomate", "Lechuga", "Cebolla"]
+  }
+
+
+]
