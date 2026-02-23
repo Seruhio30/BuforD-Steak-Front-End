@@ -3,8 +3,8 @@ import { cargarProductos } from "./productos.js";
 import { mostrarNotificacion } from "./notificaciones.js";
 
 // Burfor's Steak WHATSAPP NUMBER
-//const WHATSAPP_NUMBER = "50672047787";
-const WHATSAPP_NUMBER = "50687733663";
+const WHATSAPP_NUMBER = "50672047787";
+//const WHATSAPP_NUMBER = "50687733663";
 
 
 //TARIFAS DE ENVIO
